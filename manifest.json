@@ -1,0 +1,18 @@
+{
+  "data_version": "2026-11-05",
+  "files": {
+    "README.md": "866af487b5fcf30aeb65324f8cc865a1f18df9a7cd460e7494c5b134d0b22011",
+    "classification_summary.csv": "bcec9b02b4f7ec1cfaa72cf2e59d1a802552922b3be3d5d176fe2d021e3323bc",
+    "data_dictionary.csv": "608288db089115d9aa610848b7dc8f1aef889ca6d8feab296d821b69ffaf11df",
+    "feature_dictionary_264.csv": "c3a05d558e2eb559ea95c71cd445ab7357e5b66613db71c39ae8ba2b22fb93c6",
+    "fitted_coefficients_54.csv": "75a6a183d4719803ac230fdfc5f38011ffa774b5391f1e53f52b6c8a5e216d7e",
+    "observation_response_linkage_73.csv": "9ce54769543abdcefa5a659643ded7922ff788ae674ac4435ae54fb0a5b23ec1",
+    "personalization_settings_6.csv": "b9ec7f1af3a638fafec304621403a6a539b9e63fc32e7277e099dd322175eb2e",
+    "preinteraction_items_7.csv": "85c92380b06ed4b7e75b37b0d8c9c667578ea174ee938141c2e1c2e5cbe8462c",
+    "questionnaire_scored_items_75.csv": "3ac9605d07efd5c3ddf79f2f82915dc910e11491cb798fc5d276a122e08459be",
+    "questionnaire_scores_75.csv": "79b920d00765507ddfd9ac822a195cdc952dd49c3b00c48f98e22a08990ba3fb",
+    "response_predictions_54.csv": "a72da7010a0a85d0a583c881d796aa95ae17b20d9d5ea261d99faec5426d1b3d",
+    "signal_features_delta_70.csv": "f459563bb459c21f0d9d583138f28c90d9cc920650380bfe53705346234c53ac",
+    "signal_features_raw_70.csv": "2adbc18b59c366ec4972e5da69c423b5db2715f576edd9ebfffcb173e2ce5dd7"
+  }
+}
