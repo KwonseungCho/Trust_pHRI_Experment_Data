@@ -1,6 +1,6 @@
 # Data for personalized trust prediction during post-stroke exoskeleton walking
 
-Data version: 2026-11-05. This data release corresponds to the revised manuscript. Analysis code is excluded.
+Data version: 2026-11-05. Documentation revision: 2026-11-13. The 12 CSV files are unchanged from the verified published version [69bc588](https://github.com/KwonseungCho/Trust-pHRI-Experment-Data/tree/69bc5883e70669360b3eec8a949b735049a72a31). This documentation revision updates the README and manifest only. The files correspond to the revised manuscript. Analysis code is excluded from this package and is available from the corresponding author on reasonable request.
 
 ## Units of analysis
 
@@ -48,10 +48,15 @@ For PCA-Delta under Trust-only the main model classified 47/54 responses correct
 
 ## Relationship to the earlier repository export
 
-Earlier files such as the 73-row `survey_data.csv` reflect an observation-level export, older scoring and category terminology. They should be retained in a clearly labelled legacy folder if needed, rather than used as current response-level targets. This release distinguishes all 75 administrations, the 73-observation pre-exclusion linkage, and the final 70-observation/54-response prediction sample. The final three-item scoring is defined above. Feature columns use the harmonized EMG identifiers in the final analysis.
+Earlier files such as the 73-row `survey_data.csv` reflected an observation-level export, older scoring, and category terminology. The earlier `data` directory was removed in repository commit [05710af](https://github.com/KwonseungCho/Trust-pHRI-Experment-Data/commit/05710af); those exports remain accessible through the commit history and should not be used as current response-level targets. The current CSV version is fixed by the commit link above. This package distinguishes all 75 administrations, the 73-observation pre-exclusion linkage, and the final 70-observation/54-response prediction sample. The final three-item scoring is defined above. Feature columns use the harmonized EMG identifiers in the final analysis.
 
 ## Sharing scope
 
-These files contain pseudonymous study IDs, questionnaire scores, processed signal features and derived prediction results. They exclude participant names, contact details, clinical records, photographs, raw continuous recordings and analysis code. Publication is subject to the author's participant-consent and institutional sharing scope.
+These files contain pseudonymous study IDs, questionnaire scores, processed signal features and derived prediction results. They exclude participant names, contact details, clinical records, photographs, raw continuous recordings and analysis code. Analysis code is available from the corresponding author on reasonable request. The existing participant-consent and institutional sharing scope still applies; this documentation update does not expand it. No license file was present in the verified repository version, and this package does not add a license or grant additional reuse permissions.
 
 Detailed feature names are retained from the final extraction pipeline. Physical units not independently documented by the source metadata are not inferred; use the stored feature scales and the processing description in the manuscript.
+
+
+## Recalculation and reproducibility
+
+The stored response predictions and class labels support recalculation of the reported classification metrics, including the 16 comparison rows in `classification_summary.csv`. This package does not include executable training or analysis code, raw sensor waveforms, or the complete computational environment; it therefore does not provide an end-to-end rerun of model fitting. The manuscript describes scoring, linkage, held-out evaluation, and model settings.
